@@ -1,0 +1,6 @@
+Port 6622
+HostKey C:/Users/admin/Desktop/OpenSSH-Win64/key/ssh_host_rsa_key
+HostKey C:/Users/admin/Desktop/OpenSSH-Win64/key/ssh_host_ed25519_key
+StrictModes no
+AuthorizedKeysFile C:/Users/admin/Desktop/OpenSSH-Win64/key/authorized_keys
+Subsystem sftp C:/Users/admin/Desktop/OpenSSH-Win64/sftp-server.exe
